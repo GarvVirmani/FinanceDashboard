@@ -58,7 +58,7 @@ Login at \`POST /auth/login\` and then click **Authorize** → \`Bearer <token>\
           required: ['email', 'password'],
           properties: {
             email: { type: 'string', format: 'email', example: 'admin@gmail.com' },
-            password: { type: 'string', example: 'StrongPass123' },
+            password: { type: 'string', example: 'admin123' },
           },
         },
         RegisterRequest: {
@@ -67,7 +67,7 @@ Login at \`POST /auth/login\` and then click **Authorize** → \`Bearer <token>\
           properties: {
             name: { type: 'string', example: 'System Admin' },
             email: { type: 'string', format: 'email', example: 'admin@gmail.com' },
-            password: { type: 'string', minLength: 8, example: 'StrongPass123' },
+            password: { type: 'string', minLength: 8, example: 'admin123' },
             role: { type: 'string', enum: ['VIEWER', 'ANALYST', 'ADMIN'], example: 'ADMIN' },
           },
         },

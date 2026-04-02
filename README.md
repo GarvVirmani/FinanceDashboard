@@ -100,7 +100,7 @@ src/
 {
   "name": "System Admin",
   "email": "admin@gmail.com",
-  "password": "StrongPass123",
+  "password": "admin123",
   "role": "ADMIN"
 }
 ```
@@ -109,7 +109,7 @@ src/
 ```json
 {
   "email": "admin@gmail.com",
-  "password": "StrongPass123"
+  "password": "admin123"
 }
 ```
 
